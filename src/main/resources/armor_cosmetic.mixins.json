@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "package": "com.skd.armorcosmetic.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinPlayer",
+    "MixinPlayerDataStorage"
+  ],
+  "client": [
+    "MixinPlayerRenderer",
+    "MixinNbtPredicate",
+    "AccessorAbstractContainerScreen",
+    "AccessorInventoryScreen",
+    "MixinInventoryScreen"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
