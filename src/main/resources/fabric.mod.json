@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "armor_cosmetic",
+	"version": "${version}",
+	"name": "Armor Cosmetic",
+	"description": "This mod allows you to wear two sets of armor, one for display, one for function. You can also hide armor for your skin. For PVP, you can stop the mod from functioning on your client side.",
+	"authors": [
+		"skd"
+	],
+	"contributors": [
+		"zlainsama - original author",
+		"dmillerw - original author",
+		"azanor - some code learned from baubles"
+	],
+	"contact": {
+		"sources": "https://github.com/codex-skd/armor-cosmetic"
+	},
+	"license": "MMPL-1.0.1",
+	"icon": "armor_cosmetic.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.skd.armorcosmetic.ArmorCosmetic"
+		],
+		"client": [
+			"com.skd.armorcosmetic.ArmorCosmeticClient"
+		]
+	},
+	"mixins": [
+		"armor_cosmetic.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
