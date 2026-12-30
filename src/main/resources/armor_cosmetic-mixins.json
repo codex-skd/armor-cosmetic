@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.skd.armorcosmetic.init.neoforge.mixins",
+  "compatibilityLevel": "JAVA_16",
+  "client": [
+    "MixinPlayerRenderer",
+    "MixinDragonSurvivalArmor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
