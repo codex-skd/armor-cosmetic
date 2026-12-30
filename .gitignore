@@ -1,0 +1,18 @@
+.gradle/
+build/
+run/
+temp/
+lib_ext/
+*.log
+nul
+*_errors.txt
+TEMPLATE_LICENSE.txt
+.idea/
+.vscode/
+.eclipse/
+*.iml
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+# Graphify - solo el snapshot actual se versiona, nunca copias fechadas
+graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
