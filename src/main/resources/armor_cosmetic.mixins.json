@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "package": "com.skd.armorcosmetic.mixins",
+  "compatibilityLevel": "JAVA_16",
+  "client": [
+    "MixinPlayerRenderer",
+    "MixinNbtPredicate",
+    "MixinInventoryScreen",
+    "MixinHumanoidArmorLayerDebug",
+    "MixinEquipmentLayerRendererDebug",
+    "MixinDragonSurvivalArmor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
